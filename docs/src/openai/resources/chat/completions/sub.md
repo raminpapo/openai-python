@@ -1,0 +1,413 @@
+# Keyword Index: completions
+
+**Path**: `src/openai/resources/chat/completions`
+
+---
+
+## All Keywords from This Folder
+
+This index aggregates keywords from all files in this directory.
+
+
+**Total Keywords**: 87
+
+---
+
+## A
+
+### API
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+### AsyncCompletions
+
+Found in 1 file(s):
+- `completions_py`
+
+### AsyncCompletionsWithRawResponse
+
+Found in 1 file(s):
+- `completions_py`
+
+### AsyncCompletionsWithStreamingResponse
+
+Found in 1 file(s):
+- `completions_py`
+
+### AsyncMessages
+
+Found in 1 file(s):
+- `messages_py`
+
+### AsyncMessagesWithRawResponse
+
+Found in 1 file(s):
+- `messages_py`
+
+### AsyncMessagesWithStreamingResponse
+
+Found in 1 file(s):
+- `messages_py`
+
+### AsyncOpenAI
+
+Found in 1 file(s):
+- `completions_py`
+
+### AsyncPaginator
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+### annotations
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+## B
+
+### BaseModel
+
+Found in 1 file(s):
+- `completions_py`
+
+### Body
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+## C
+
+### CONTRIBUTING
+
+Found in 3 file(s):
+- `completions_py`
+- `messages_py`
+- `__init___py`
+
+### ChatCompletion
+
+Found in 1 file(s):
+- `completions_py`
+
+### ChatCompletionAudioParam
+
+Found in 1 file(s):
+- `completions_py`
+
+### ChatCompletionChunk
+
+Found in 1 file(s):
+- `completions_py`
+
+### ChatCompletionDeleted
+
+Found in 1 file(s):
+- `completions_py`
+
+### ChatCompletionMessageParam
+
+Found in 1 file(s):
+- `completions_py`
+
+### ChatCompletionPredictionContentParam
+
+Found in 1 file(s):
+- `completions_py`
+
+### ChatCompletionStoreMessage
+
+Found in 1 file(s):
+- `messages_py`
+
+### ChatCompletionStreamManager
+
+Found in 1 file(s):
+- `completions_py`
+
+### ChatCompletionStreamOptionsParam
+
+Found in 1 file(s):
+- `completions_py`
+
+### ChatCompletionToolChoiceOptionParam
+
+Found in 1 file(s):
+- `completions_py`
+
+### ChatCompletionToolUnionParam
+
+Found in 1 file(s):
+- `completions_py`
+
+### ChatModel
+
+Found in 1 file(s):
+- `completions_py`
+
+### Completions
+
+Found in 1 file(s):
+- `completions_py`
+
+### CompletionsWithRawResponse
+
+Found in 1 file(s):
+- `completions_py`
+
+### CompletionsWithStreamingResponse
+
+Found in 1 file(s):
+- `completions_py`
+
+### cached_property
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+### create
+
+Found in 1 file(s):
+- `completions_py`
+
+## D
+
+### Dict
+
+Found in 1 file(s):
+- `completions_py`
+
+### delete
+
+Found in 1 file(s):
+- `completions_py`
+
+## H
+
+### HTTP
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+### httpx
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+## I
+
+### inspect
+
+Found in 1 file(s):
+- `completions_py`
+
+## J
+
+### JSON
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+## L
+
+### Literal
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+### list
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+## M
+
+### MathResponse
+
+Found in 1 file(s):
+- `completions_py`
+
+### Messages
+
+Found in 1 file(s):
+- `messages_py`
+
+### MessagesWithRawResponse
+
+Found in 1 file(s):
+- `messages_py`
+
+### MessagesWithStreamingResponse
+
+Found in 1 file(s):
+- `messages_py`
+
+### Metadata
+
+Found in 1 file(s):
+- `completions_py`
+
+### maybe_transform
+
+Found in 1 file(s):
+- `messages_py`
+
+### message_list_params
+
+Found in 1 file(s):
+- `messages_py`
+
+### messages
+
+Found in 1 file(s):
+- `completions_py`
+
+## O
+
+### OpenAI
+
+Found in 1 file(s):
+- `completions_py`
+
+### overload
+
+Found in 1 file(s):
+- `completions_py`
+
+## P
+
+### ParsedChatCompletion
+
+Found in 1 file(s):
+- `completions_py`
+
+### parse
+
+Found in 1 file(s):
+- `completions_py`
+
+### parser
+
+Found in 1 file(s):
+- `completions_py`
+
+### partial
+
+Found in 1 file(s):
+- `completions_py`
+
+### pydantic
+
+Found in 1 file(s):
+- `completions_py`
+
+## R
+
+### ReasoningEffort
+
+Found in 1 file(s):
+- `completions_py`
+
+### required_args
+
+Found in 1 file(s):
+- `completions_py`
+
+### retrieve
+
+Found in 1 file(s):
+- `completions_py`
+
+## S
+
+### Step
+
+Found in 1 file(s):
+- `completions_py`
+
+### Stream
+
+Found in 1 file(s):
+- `completions_py`
+
+### SyncAPIResource
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+### SyncCursorPage
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+### stream
+
+Found in 1 file(s):
+- `completions_py`
+
+## T
+
+### to_streamed_response_wrapper
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+## U
+
+### update
+
+Found in 1 file(s):
+- `completions_py`
+
+## V
+
+### validate_response_format
+
+Found in 1 file(s):
+- `completions_py`
+
+## W
+
+### with_raw_response
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+### with_streaming_response
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+## _
+
+### __init__
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+### _legacy_response
+
+Found in 2 file(s):
+- `completions_py`
+- `messages_py`
+
+---
+
+*Generated by Repo Book Generator v1.0.0 on 2025-11-18T22:45:16.524705*

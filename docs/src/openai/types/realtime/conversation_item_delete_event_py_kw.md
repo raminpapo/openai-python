@@ -1,0 +1,36 @@
+# Keyword Index: conversation_item_delete_event.py
+
+## File: `src/openai/types/realtime/conversation_item_delete_event.py`
+
+## Keywords (5 total)
+
+### B
+
+- **BaseModel** <a name="basemodel"></a>
+  - Defined in: `src/openai/types/realtime/conversation_item_delete_event.py`
+  - Reference: [View in docs](./conversation_item_delete_event_py_docs.md)
+
+### C
+
+- **CONTRIBUTING** <a name="contributing"></a>
+  - Defined in: `src/openai/types/realtime/conversation_item_delete_event.py`
+  - Reference: [View in docs](./conversation_item_delete_event_py_docs.md)
+- **ConversationItemDeleteEvent** <a name="conversationitemdeleteevent"></a>
+  - Defined in: `src/openai/types/realtime/conversation_item_delete_event.py`
+  - Reference: [View in docs](./conversation_item_delete_event_py_docs.md)
+
+### L
+
+- **Literal** <a name="literal"></a>
+  - Defined in: `src/openai/types/realtime/conversation_item_delete_event.py`
+  - Reference: [View in docs](./conversation_item_delete_event_py_docs.md)
+
+### O
+
+- **Optional** <a name="optional"></a>
+  - Defined in: `src/openai/types/realtime/conversation_item_delete_event.py`
+  - Reference: [View in docs](./conversation_item_delete_event_py_docs.md)
+
+
+---
+*Generated on 2025-11-18T22:43:26.371990*

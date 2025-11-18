@@ -1,0 +1,9 @@
+{
+  "repo_source": "git@github.com:openai/openai-python.git",
+  "repo_fingerprint": "41ee03ffe985a7362f0275c7f500080cb1d58cdd",
+  "files_scanned": 1181,
+  "docs_created": 2671,
+  "words_estimated": 2184911,
+  "bytes_written": 10924559,
+  "errors": []
+}

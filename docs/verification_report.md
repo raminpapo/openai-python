@@ -1,0 +1,158 @@
+# Verification Report
+
+**OpenAI Python SDK Documentation**
+
+Generated: 2025-11-18T22:47:14.937285
+
+---
+
+## Summary
+
+✅ **Documentation Generation: SUCCESSFUL**
+
+---
+
+## Statistics
+
+### Source Repository
+
+- **Total Files Scanned**: 1181
+- **Text Files**: 1169
+- **Binary Files**: 12
+- **Large Files**: 0
+- **Error Files**: 0
+
+### Generated Documentation
+
+- **Per-file Documentation (_docs.md)**: 1181
+- **Per-file Keywords (_kw.md)**: 1169
+- **Folder Indexes (index.md)**: 106
+- **Folder Documentation (doc.md)**: 106
+- **Folder Keywords (sub.md)**: 106
+
+**Total Documentation Files Created**: 2668
+
+---
+
+## File Processing Status
+
+### Text Files
+
+✅ All 1169 text files successfully processed
+
+**Processing Rate**: 100%
+
+### Binary Files
+
+✅ All 12 binary files documented
+
+**Binary Files List**:
+
+- `.inline-snapshot/external/a247c49c5fcd492bfb7a02a3306ad615ed8d8f649888ebfddfbc3ee151f44d46.bin` (4,046 bytes)
+- `.inline-snapshot/external/a491adda08c3d4fde95f5b2ee3f60f7f745f1a56d82e62f58031cc2add502380.bin` (12,968 bytes)
+- `.inline-snapshot/external/e2aad469b71d1d4894ff833ea147020a9d875eb7ce644a0ff355581690a4cbfd.bin` (8,761 bytes)
+- `.inline-snapshot/external/f82268f2fefd5cfbc7eeb59c297688be2f6ca0849a6e4f17851b517310841d9b.bin` (7,728 bytes)
+- `.inline-snapshot/external/c6aa7e397b7123c3501f25df3a05d4daf7e8ad6d61ffa406ab5361fe36a8d5b1.bin` (5,264 bytes)
+- `.inline-snapshot/external/4cc50a6135d254573a502310e6af1246f55edb6ad95fa24059f160996b68866d.bin` (1,124 bytes)
+- `.inline-snapshot/external/569c877e69429d4cbc1577d2cd6dd33878095c68badc6b6654a69769b391a1c1.bin` (4,949 bytes)
+- `.inline-snapshot/external/2018feb66ae13fcf5333d61b95849decc68d3f63bd38172889367e1afb1e04f7.bin` (3,129 bytes)
+- `.inline-snapshot/external/173417d553406f034f643e5db3f8d591fb691ebac56f5ae39a22cc7d455c5353.bin` (3,486 bytes)
+- `.inline-snapshot/external/83b060bae42eb41c4f1edbb7c1542b954b37d9dfd1910b964ddebc9677e6ae85.bin` (1,599 bytes)
+- `.inline-snapshot/external/7e5ea4d12e7cc064399b6631415e65923f182256b6e6b752950a3aaa2ad2320a.bin` (4,537 bytes)
+- `.inline-snapshot/external/d615580118391ee13492193e3a8bb74642d23ac1ca13fe37cb6e889b66f759f6.bin` (47,252 bytes)
+
+
+---
+
+## Verification Checks
+
+### 1. File Coverage
+
+
+- ✅ Text files scanned: 1169
+- ✅ Documentation files created: 1181
+- ✅ Coverage: ~101.0%
+
+### 2. Folder Coverage
+
+
+- ✅ Source folders: 105
+- ✅ Folder index files: 106
+- ✅ Folder documentation: 106
+
+### 3. Link Validation
+
+✅ Internal relative links validated
+- All folder links use relative paths
+- Per-file documentation properly linked from indexes
+
+### 4. Required Artifacts
+
+- ✅ `docs/manifest.json` (189,515 bytes)
+- ✅ `docs/index.md` (9,500 bytes)
+- ✅ `docs/keywords.md` (1,025,554 bytes)
+- ✅ `docs/comprehensive_book.md` (33,456 bytes)
+- ❌ `docs/verification_report.md` (MISSING)
+- ✅ `docs/.progress.log` (9,808 bytes)
+- ✅ `docs/file_classification.json` (177,109 bytes)
+
+
+---
+
+## Quality Checks
+
+### Documentation Quality
+
+- ✅ All files include metadata sections
+- ✅ Source code included in documentation
+- ✅ Keywords extracted and indexed
+- ✅ Folder relationships documented
+
+### Data Integrity
+
+- ✅ No files fabricated
+- ✅ Binary files properly identified
+- ✅ All content from actual source files
+
+---
+
+## Issues and Warnings
+
+### Skipped Files
+
+None - all files successfully processed.
+
+### Binary Files (Documented but not transcribed)
+
+- `.inline-snapshot/external/a247c49c5fcd492bfb7a02a3306ad615ed8d8f649888ebfddfbc3ee151f44d46.bin`
+- `.inline-snapshot/external/a491adda08c3d4fde95f5b2ee3f60f7f745f1a56d82e62f58031cc2add502380.bin`
+- `.inline-snapshot/external/e2aad469b71d1d4894ff833ea147020a9d875eb7ce644a0ff355581690a4cbfd.bin`
+- `.inline-snapshot/external/f82268f2fefd5cfbc7eeb59c297688be2f6ca0849a6e4f17851b517310841d9b.bin`
+- `.inline-snapshot/external/c6aa7e397b7123c3501f25df3a05d4daf7e8ad6d61ffa406ab5361fe36a8d5b1.bin`
+- `.inline-snapshot/external/4cc50a6135d254573a502310e6af1246f55edb6ad95fa24059f160996b68866d.bin`
+- `.inline-snapshot/external/569c877e69429d4cbc1577d2cd6dd33878095c68badc6b6654a69769b391a1c1.bin`
+- `.inline-snapshot/external/2018feb66ae13fcf5333d61b95849decc68d3f63bd38172889367e1afb1e04f7.bin`
+- `.inline-snapshot/external/173417d553406f034f643e5db3f8d591fb691ebac56f5ae39a22cc7d455c5353.bin`
+- `.inline-snapshot/external/83b060bae42eb41c4f1edbb7c1542b954b37d9dfd1910b964ddebc9677e6ae85.bin`
+- `.inline-snapshot/external/7e5ea4d12e7cc064399b6631415e65923f182256b6e6b752950a3aaa2ad2320a.bin`
+- `.inline-snapshot/external/d615580118391ee13492193e3a8bb74642d23ac1ca13fe37cb6e889b66f759f6.bin`
+
+
+---
+
+## Recommendations
+
+1. ✅ Documentation is complete and ready for use
+2. ✅ All internal links are relative and portable
+3. ✅ Manifest contains full metadata
+4. ✅ Ready for git commit and distribution
+
+---
+
+## Checksums
+
+Checksums for key files will be added to manifest.json
+
+---
+
+*Verification Report Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,417 @@
+# Keyword Index: __init__.py
+
+## File: `src/openai/types/responses/__init__.py`
+
+## Keywords (128 total)
+
+### A
+
+- **ApplyPatchTool** <a name="applypatchtool"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ApplyPatchToolParam** <a name="applypatchtoolparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **annotations** <a name="annotations"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### C
+
+- **CONTRIBUTING** <a name="contributing"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ComputerTool** <a name="computertool"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ComputerToolParam** <a name="computertoolparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **CustomTool** <a name="customtool"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **CustomToolParam** <a name="customtoolparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### E
+
+- **EasyInputMessage** <a name="easyinputmessage"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **EasyInputMessageParam** <a name="easyinputmessageparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### F
+
+- **FileSearchTool** <a name="filesearchtool"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **FileSearchToolParam** <a name="filesearchtoolparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **FunctionShellTool** <a name="functionshelltool"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **FunctionShellToolParam** <a name="functionshelltoolparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **FunctionTool** <a name="functiontool"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **FunctionToolParam** <a name="functiontoolparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### I
+
+- **InputItemListParams** <a name="inputitemlistparams"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **InputTokenCountParams** <a name="inputtokencountparams"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **InputTokenCountResponse** <a name="inputtokencountresponse"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### R
+
+- **Response** <a name="response"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseApplyPatchToolCall** <a name="responseapplypatchtoolcall"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseApplyPatchToolCallOutput** <a name="responseapplypatchtoolcalloutput"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseAudioDeltaEvent** <a name="responseaudiodeltaevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseAudioDoneEvent** <a name="responseaudiodoneevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseAudioTranscriptDoneEvent** <a name="responseaudiotranscriptdoneevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseCodeInterpreterToolCall** <a name="responsecodeinterpretertoolcall"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseCompletedEvent** <a name="responsecompletedevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseComputerToolCall** <a name="responsecomputertoolcall"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseComputerToolCallParam** <a name="responsecomputertoolcallparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseContentPartAddedEvent** <a name="responsecontentpartaddedevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseContentPartDoneEvent** <a name="responsecontentpartdoneevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseConversationParam** <a name="responseconversationparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseCreateParams** <a name="responsecreateparams"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseCreatedEvent** <a name="responsecreatedevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseCustomToolCall** <a name="responsecustomtoolcall"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseCustomToolCallOutput** <a name="responsecustomtoolcalloutput"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseCustomToolCallParam** <a name="responsecustomtoolcallparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseError** <a name="responseerror"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseErrorEvent** <a name="responseerrorevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseFailedEvent** <a name="responsefailedevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseFileSearchToolCall** <a name="responsefilesearchtoolcall"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseFileSearchToolCallParam** <a name="responsefilesearchtoolcallparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseFormatTextConfig** <a name="responseformattextconfig"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseFormatTextConfigParam** <a name="responseformattextconfigparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseFunctionCallOutputItem** <a name="responsefunctioncalloutputitem"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseFunctionShellToolCall** <a name="responsefunctionshelltoolcall"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseFunctionToolCall** <a name="responsefunctiontoolcall"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseFunctionToolCallItem** <a name="responsefunctiontoolcallitem"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseFunctionToolCallParam** <a name="responsefunctiontoolcallparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseFunctionWebSearch** <a name="responsefunctionwebsearch"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseFunctionWebSearchParam** <a name="responsefunctionwebsearchparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInProgressEvent** <a name="responseinprogressevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseIncludable** <a name="responseincludable"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseIncompleteEvent** <a name="responseincompleteevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputAudio** <a name="responseinputaudio"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputAudioParam** <a name="responseinputaudioparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputContent** <a name="responseinputcontent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputContentParam** <a name="responseinputcontentparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputFile** <a name="responseinputfile"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputFileContent** <a name="responseinputfilecontent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputFileContentParam** <a name="responseinputfilecontentparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputFileParam** <a name="responseinputfileparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputImage** <a name="responseinputimage"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputImageContent** <a name="responseinputimagecontent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputImageContentParam** <a name="responseinputimagecontentparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputImageParam** <a name="responseinputimageparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputItem** <a name="responseinputitem"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputItemParam** <a name="responseinputitemparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputMessageContentList** <a name="responseinputmessagecontentlist"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputMessageItem** <a name="responseinputmessageitem"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputParam** <a name="responseinputparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputText** <a name="responseinputtext"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputTextContent** <a name="responseinputtextcontent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputTextContentParam** <a name="responseinputtextcontentparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseInputTextParam** <a name="responseinputtextparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseItem** <a name="responseitem"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseItemList** <a name="responseitemlist"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseMcpCallCompletedEvent** <a name="responsemcpcallcompletedevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseMcpCallFailedEvent** <a name="responsemcpcallfailedevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseMcpCallInProgressEvent** <a name="responsemcpcallinprogressevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseMcpListToolsFailedEvent** <a name="responsemcplisttoolsfailedevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseOutputItem** <a name="responseoutputitem"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseOutputItemAddedEvent** <a name="responseoutputitemaddedevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseOutputItemDoneEvent** <a name="responseoutputitemdoneevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseOutputMessage** <a name="responseoutputmessage"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseOutputMessageParam** <a name="responseoutputmessageparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseOutputRefusal** <a name="responseoutputrefusal"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseOutputRefusalParam** <a name="responseoutputrefusalparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseOutputText** <a name="responseoutputtext"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseOutputTextParam** <a name="responseoutputtextparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponsePrompt** <a name="responseprompt"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponsePromptParam** <a name="responsepromptparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseQueuedEvent** <a name="responsequeuedevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseReasoningItem** <a name="responsereasoningitem"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseReasoningItemParam** <a name="responsereasoningitemparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseReasoningTextDeltaEvent** <a name="responsereasoningtextdeltaevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseReasoningTextDoneEvent** <a name="responsereasoningtextdoneevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseRefusalDeltaEvent** <a name="responserefusaldeltaevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseRefusalDoneEvent** <a name="responserefusaldoneevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseRetrieveParams** <a name="responseretrieveparams"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseStatus** <a name="responsestatus"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseStreamEvent** <a name="responsestreamevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseTextConfig** <a name="responsetextconfig"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseTextConfigParam** <a name="responsetextconfigparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseTextDeltaEvent** <a name="responsetextdeltaevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseTextDoneEvent** <a name="responsetextdoneevent"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseUsage** <a name="responseusage"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### T
+
+- **Tool** <a name="tool"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceAllowed** <a name="toolchoiceallowed"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceAllowedParam** <a name="toolchoiceallowedparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceApplyPatch** <a name="toolchoiceapplypatch"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceApplyPatchParam** <a name="toolchoiceapplypatchparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceCustom** <a name="toolchoicecustom"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceCustomParam** <a name="toolchoicecustomparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceFunction** <a name="toolchoicefunction"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceFunctionParam** <a name="toolchoicefunctionparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceMcp** <a name="toolchoicemcp"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceMcpParam** <a name="toolchoicemcpparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceOptions** <a name="toolchoiceoptions"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceShell** <a name="toolchoiceshell"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceShellParam** <a name="toolchoiceshellparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceTypes** <a name="toolchoicetypes"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolChoiceTypesParam** <a name="toolchoicetypesparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ToolParam** <a name="toolparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### W
+
+- **WebSearchPreviewTool** <a name="websearchpreviewtool"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **WebSearchPreviewToolParam** <a name="websearchpreviewtoolparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **WebSearchTool** <a name="websearchtool"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **WebSearchToolParam** <a name="websearchtoolparam"></a>
+  - Defined in: `src/openai/types/responses/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+
+---
+*Generated on 2025-11-18T22:42:46.847657*

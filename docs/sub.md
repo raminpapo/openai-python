@@ -1,0 +1,499 @@
+# Keyword Index: Repository Root
+
+**Path**: `.`
+
+---
+
+## All Keywords from This Folder
+
+This index aggregates keywords from all files in this directory.
+
+
+**Total Keywords**: 97
+
+---
+
+## A
+
+### ANY
+
+Found in 1 file(s):
+- `LICENSE`
+
+### API
+
+Found in 4 file(s):
+- `README_md`
+- `CHANGELOG_md`
+- `helpers_md`
+- `pyproject_toml`
+
+### APPENDIX
+
+Found in 1 file(s):
+- `LICENSE`
+
+### ARG
+
+Found in 1 file(s):
+- `pyproject_toml`
+
+### AZURE_OPENAI_AD_TOKEN
+
+Found in 1 file(s):
+- `README_md`
+
+### AZURE_OPENAI_API_KEY
+
+Found in 1 file(s):
+- `README_md`
+
+### AZURE_OPENAI_ENDPOINT
+
+Found in 1 file(s):
+- `README_md`
+
+## B
+
+### B006
+
+Found in 1 file(s):
+- `pyproject_toml`
+
+### BASIS
+
+Found in 1 file(s):
+- `LICENSE`
+
+### BREAKING
+
+Found in 1 file(s):
+- `CHANGELOG_md`
+
+## C
+
+### CHANGES
+
+Found in 1 file(s):
+- `CHANGELOG_md`
+
+### CLI
+
+Found in 1 file(s):
+- `CHANGELOG_md`
+
+### CONDITIONS
+
+Found in 1 file(s):
+- `LICENSE`
+
+### CONTRIBUTING
+
+Found in 2 file(s):
+- `README_md`
+- `CHANGELOG_md`
+
+### config_hash
+
+Found in 1 file(s):
+- `_stats_yml`
+
+### configured_endpoints
+
+Found in 1 file(s):
+- `_stats_yml`
+
+## D
+
+### DISTRIBUTION
+
+Found in 1 file(s):
+- `LICENSE`
+
+## E
+
+### E722
+
+Found in 1 file(s):
+- `pyproject_toml`
+
+### END
+
+Found in 1 file(s):
+- `LICENSE`
+
+## F
+
+### F401
+
+Found in 1 file(s):
+- `pyproject_toml`
+
+### FA102
+
+Found in 1 file(s):
+- `pyproject_toml`
+
+### FITNESS
+
+Found in 1 file(s):
+- `LICENSE`
+
+### files
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+## G
+
+### GET
+
+Found in 1 file(s):
+- `CHANGELOG_md`
+
+### GPT
+
+Found in 1 file(s):
+- `CHANGELOG_md`
+
+## H
+
+### HTTP
+
+Found in 2 file(s):
+- `README_md`
+- `CHANGELOG_md`
+
+### header
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+### hidden
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+### https
+
+Found in 2 file(s):
+- `release-please-config_json`
+- `_stats_yml`
+
+## I
+
+### IMPORTANT
+
+Found in 1 file(s):
+- `README_md`
+
+### INFRINGEMENT
+
+Found in 1 file(s):
+- `LICENSE`
+
+## J
+
+### JSON
+
+Found in 2 file(s):
+- `README_md`
+- `helpers_md`
+
+## K
+
+### KIND
+
+Found in 1 file(s):
+- `LICENSE`
+
+## L
+
+### LICENSE
+
+Found in 1 file(s):
+- `LICENSE`
+
+## M
+
+### MCP
+
+Found in 1 file(s):
+- `CHANGELOG_md`
+
+### MERCHANTABILITY
+
+Found in 1 file(s):
+- `LICENSE`
+
+### major
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+## N
+
+### NON
+
+Found in 1 file(s):
+- `LICENSE`
+
+### NOTICE
+
+Found in 1 file(s):
+- `LICENSE`
+
+### NOT_GIVEN
+
+Found in 1 file(s):
+- `CHANGELOG_md`
+
+### nox
+
+Found in 1 file(s):
+- `noxfile_py`
+
+## O
+
+### OPENAI_API_KEY
+
+Found in 1 file(s):
+- `README_md`
+
+### OPENAI_API_VERSION
+
+Found in 1 file(s):
+- `README_md`
+
+### OPENAI_BASE_URL
+
+Found in 1 file(s):
+- `README_md`
+
+### OPENAI_LOG
+
+Found in 1 file(s):
+- `README_md`
+
+### OPENAI_WEBHOOK_SECRET
+
+Found in 1 file(s):
+- `README_md`
+
+### OSI
+
+Found in 1 file(s):
+- `pyproject_toml`
+
+### openapi_spec_hash
+
+Found in 1 file(s):
+- `_stats_yml`
+
+### openapi_spec_url
+
+Found in 1 file(s):
+- `_stats_yml`
+
+## P
+
+### PARTICULAR
+
+Found in 1 file(s):
+- `LICENSE`
+
+### POSIX
+
+Found in 1 file(s):
+- `pyproject_toml`
+
+### POST
+
+Found in 1 file(s):
+- `README_md`
+
+### PURPOSE
+
+Found in 1 file(s):
+- `LICENSE`
+
+### PYPI_TOKEN
+
+Found in 1 file(s):
+- `CONTRIBUTING_md`
+
+### packages
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+### pattern
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+### prerelease
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+## R
+
+### README
+
+Found in 2 file(s):
+- `CHANGELOG_md`
+- `pyproject_toml`
+
+### REPRODUCTION
+
+Found in 1 file(s):
+- `LICENSE`
+
+### REST
+
+Found in 1 file(s):
+- `README_md`
+
+### release
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+## S
+
+### SDK
+
+Found in 4 file(s):
+- `README_md`
+- `CONTRIBUTING_md`
+- `helpers_md`
+- `SECURITY_md`
+
+### SECURITY
+
+Found in 1 file(s):
+- `CHANGELOG_md`
+
+### SSE
+
+Found in 1 file(s):
+- `README_md`
+
+### STT
+
+Found in 1 file(s):
+- `CHANGELOG_md`
+
+### schema
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+### section
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+### sections
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+## T
+
+### T201
+
+Found in 1 file(s):
+- `pyproject_toml`
+
+### T203
+
+Found in 1 file(s):
+- `pyproject_toml`
+
+### TC004
+
+Found in 1 file(s):
+- `pyproject_toml`
+
+### TERMS
+
+Found in 1 file(s):
+- `LICENSE`
+
+### TID251
+
+Found in 1 file(s):
+- `pyproject_toml`
+
+### TITLE
+
+Found in 1 file(s):
+- `LICENSE`
+
+### TTS
+
+Found in 1 file(s):
+- `CHANGELOG_md`
+
+### TUI
+
+Found in 1 file(s):
+- `README_md`
+
+### TYPE_CHECKING
+
+Found in 1 file(s):
+- `pyproject_toml`
+
+### tag
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+### test_pydantic_v1
+
+Found in 1 file(s):
+- `noxfile_py`
+
+### type
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+## U
+
+### URL
+
+Found in 2 file(s):
+- `README_md`
+- `SECURITY_md`
+
+### USE
+
+Found in 1 file(s):
+- `LICENSE`
+
+## V
+
+### versioning
+
+Found in 1 file(s):
+- `release-please-config_json`
+
+## W
+
+### WARRANTIES
+
+Found in 1 file(s):
+- `LICENSE`
+
+### WITHOUT
+
+Found in 1 file(s):
+- `LICENSE`
+
+---
+
+*Generated by Repo Book Generator v1.0.0 on 2025-11-18T22:45:16.391769*

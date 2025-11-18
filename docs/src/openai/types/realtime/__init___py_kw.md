@@ -1,0 +1,381 @@
+# Keyword Index: __init__.py
+
+## File: `src/openai/types/realtime/__init__.py`
+
+## Keywords (115 total)
+
+### A
+
+- **AudioTranscription** <a name="audiotranscription"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **AudioTranscriptionParam** <a name="audiotranscriptionparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **annotations** <a name="annotations"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### C
+
+- **CONTRIBUTING** <a name="contributing"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **CallAcceptParams** <a name="callacceptparams"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **CallCreateParams** <a name="callcreateparams"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **CallReferParams** <a name="callreferparams"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **CallRejectParams** <a name="callrejectparams"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ClientSecretCreateParams** <a name="clientsecretcreateparams"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ClientSecretCreateResponse** <a name="clientsecretcreateresponse"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationCreatedEvent** <a name="conversationcreatedevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationItem** <a name="conversationitem"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationItemAdded** <a name="conversationitemadded"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationItemCreateEvent** <a name="conversationitemcreateevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationItemCreateEventParam** <a name="conversationitemcreateeventparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationItemCreatedEvent** <a name="conversationitemcreatedevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationItemDeleteEvent** <a name="conversationitemdeleteevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationItemDeleteEventParam** <a name="conversationitemdeleteeventparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationItemDeletedEvent** <a name="conversationitemdeletedevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationItemDone** <a name="conversationitemdone"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationItemParam** <a name="conversationitemparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationItemRetrieveEvent** <a name="conversationitemretrieveevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationItemTruncateEvent** <a name="conversationitemtruncateevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ConversationItemTruncatedEvent** <a name="conversationitemtruncatedevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### I
+
+- **InputAudioBufferAppendEvent** <a name="inputaudiobufferappendevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **InputAudioBufferAppendEventParam** <a name="inputaudiobufferappendeventparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **InputAudioBufferClearEvent** <a name="inputaudiobufferclearevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **InputAudioBufferClearEventParam** <a name="inputaudiobuffercleareventparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **InputAudioBufferClearedEvent** <a name="inputaudiobufferclearedevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **InputAudioBufferCommitEvent** <a name="inputaudiobuffercommitevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **InputAudioBufferCommitEventParam** <a name="inputaudiobuffercommiteventparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **InputAudioBufferCommittedEvent** <a name="inputaudiobuffercommittedevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **InputAudioBufferTimeoutTriggered** <a name="inputaudiobuffertimeouttriggered"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### L
+
+- **LogProbProperties** <a name="logprobproperties"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### M
+
+- **McpListToolsCompleted** <a name="mcplisttoolscompleted"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **McpListToolsFailed** <a name="mcplisttoolsfailed"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **McpListToolsInProgress** <a name="mcplisttoolsinprogress"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### N
+
+- **NoiseReductionType** <a name="noisereductiontype"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### O
+
+- **OutputAudioBufferClearEvent** <a name="outputaudiobufferclearevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **OutputAudioBufferClearEventParam** <a name="outputaudiobuffercleareventparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### R
+
+- **RateLimitsUpdatedEvent** <a name="ratelimitsupdatedevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeAudioConfig** <a name="realtimeaudioconfig"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeAudioConfigInput** <a name="realtimeaudioconfiginput"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeAudioConfigInputParam** <a name="realtimeaudioconfiginputparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeAudioConfigOutput** <a name="realtimeaudioconfigoutput"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeAudioConfigOutputParam** <a name="realtimeaudioconfigoutputparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeAudioConfigParam** <a name="realtimeaudioconfigparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeAudioFormats** <a name="realtimeaudioformats"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeAudioFormatsParam** <a name="realtimeaudioformatsparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeAudioInputTurnDetection** <a name="realtimeaudioinputturndetection"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeClientEvent** <a name="realtimeclientevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeClientEventParam** <a name="realtimeclienteventparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeConnectParams** <a name="realtimeconnectparams"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeError** <a name="realtimeerror"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeErrorEvent** <a name="realtimeerrorevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeFunctionTool** <a name="realtimefunctiontool"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeFunctionToolParam** <a name="realtimefunctiontoolparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeMcpApprovalRequest** <a name="realtimemcpapprovalrequest"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeMcpApprovalRequestParam** <a name="realtimemcpapprovalrequestparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeMcpApprovalResponse** <a name="realtimemcpapprovalresponse"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeMcpApprovalResponseParam** <a name="realtimemcpapprovalresponseparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeMcpListTools** <a name="realtimemcplisttools"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeMcpListToolsParam** <a name="realtimemcplisttoolsparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeMcpProtocolError** <a name="realtimemcpprotocolerror"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeMcpProtocolErrorParam** <a name="realtimemcpprotocolerrorparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeMcpToolCall** <a name="realtimemcptoolcall"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeMcpToolCallParam** <a name="realtimemcptoolcallparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeMcpToolExecutionError** <a name="realtimemcptoolexecutionerror"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeMcphttpError** <a name="realtimemcphttperror"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeMcphttpErrorParam** <a name="realtimemcphttperrorparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeResponse** <a name="realtimeresponse"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeResponseCreateMcpTool** <a name="realtimeresponsecreatemcptool"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeResponseCreateParams** <a name="realtimeresponsecreateparams"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeResponseStatus** <a name="realtimeresponsestatus"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeResponseUsage** <a name="realtimeresponseusage"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeServerEvent** <a name="realtimeserverevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeSessionClientSecret** <a name="realtimesessionclientsecret"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeSessionCreateRequest** <a name="realtimesessioncreaterequest"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeSessionCreateResponse** <a name="realtimesessioncreateresponse"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeToolChoiceConfig** <a name="realtimetoolchoiceconfig"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeToolChoiceConfigParam** <a name="realtimetoolchoiceconfigparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeToolsConfig** <a name="realtimetoolsconfig"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeToolsConfigParam** <a name="realtimetoolsconfigparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeToolsConfigUnion** <a name="realtimetoolsconfigunion"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeToolsConfigUnionParam** <a name="realtimetoolsconfigunionparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeTracingConfig** <a name="realtimetracingconfig"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeTracingConfigParam** <a name="realtimetracingconfigparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeTranscriptionSessionAudio** <a name="realtimetranscriptionsessionaudio"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeTruncation** <a name="realtimetruncation"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeTruncationParam** <a name="realtimetruncationparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **RealtimeTruncationRetentionRatio** <a name="realtimetruncationretentionratio"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseAudioDeltaEvent** <a name="responseaudiodeltaevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseAudioDoneEvent** <a name="responseaudiodoneevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseAudioTranscriptDoneEvent** <a name="responseaudiotranscriptdoneevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseCancelEvent** <a name="responsecancelevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseCancelEventParam** <a name="responsecanceleventparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseContentPartAddedEvent** <a name="responsecontentpartaddedevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseContentPartDoneEvent** <a name="responsecontentpartdoneevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseCreateEvent** <a name="responsecreateevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseCreateEventParam** <a name="responsecreateeventparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseCreatedEvent** <a name="responsecreatedevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseDoneEvent** <a name="responsedoneevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseMcpCallArgumentsDelta** <a name="responsemcpcallargumentsdelta"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseMcpCallArgumentsDone** <a name="responsemcpcallargumentsdone"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseMcpCallCompleted** <a name="responsemcpcallcompleted"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseMcpCallFailed** <a name="responsemcpcallfailed"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseMcpCallInProgress** <a name="responsemcpcallinprogress"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseOutputItemAddedEvent** <a name="responseoutputitemaddedevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseOutputItemDoneEvent** <a name="responseoutputitemdoneevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseTextDeltaEvent** <a name="responsetextdeltaevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **ResponseTextDoneEvent** <a name="responsetextdoneevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+### S
+
+- **SessionCreatedEvent** <a name="sessioncreatedevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **SessionUpdateEvent** <a name="sessionupdateevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **SessionUpdateEventParam** <a name="sessionupdateeventparam"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+- **SessionUpdatedEvent** <a name="sessionupdatedevent"></a>
+  - Defined in: `src/openai/types/realtime/__init__.py`
+  - Reference: [View in docs](./__init___py_docs.md)
+
+
+---
+*Generated on 2025-11-18T22:43:26.434363*

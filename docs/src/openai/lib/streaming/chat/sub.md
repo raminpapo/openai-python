@@ -1,0 +1,408 @@
+# Keyword Index: chat
+
+**Path**: `src/openai/lib/streaming/chat`
+
+---
+
+## All Keywords from This Folder
+
+This index aggregates keywords from all files in this directory.
+
+
+**Total Keywords**: 74
+
+---
+
+## A
+
+### API
+
+Found in 1 file(s):
+- `_completions_py`
+
+### AsyncChatCompletionStream
+
+Found in 1 file(s):
+- `_completions_py`
+
+### AsyncChatCompletionStreamManager
+
+Found in 1 file(s):
+- `_completions_py`
+
+### accumulate_delta
+
+Found in 1 file(s):
+- `_completions_py`
+
+### annotations
+
+Found in 2 file(s):
+- `_completions_py`
+- `_types_py`
+
+## B
+
+### BaseModel
+
+Found in 1 file(s):
+- `_events_py`
+
+### build
+
+Found in 1 file(s):
+- `_completions_py`
+
+## C
+
+### ChatCompletionChunk
+
+Found in 2 file(s):
+- `_events_py`
+- `_completions_py`
+
+### ChatCompletionStream
+
+Found in 1 file(s):
+- `_completions_py`
+
+### ChatCompletionStreamManager
+
+Found in 1 file(s):
+- `_completions_py`
+
+### ChatCompletionStreamState
+
+Found in 1 file(s):
+- `_completions_py`
+
+### Choice
+
+Found in 1 file(s):
+- `_completions_py`
+
+### ChoiceEventState
+
+Found in 1 file(s):
+- `_completions_py`
+
+### ChoiceLogprobs
+
+Found in 1 file(s):
+- `_completions_py`
+
+### ChunkEvent
+
+Found in 1 file(s):
+- `_events_py`
+
+### ContentDeltaEvent
+
+Found in 1 file(s):
+- `_events_py`
+
+### ContentDoneEvent
+
+Found in 1 file(s):
+- `_events_py`
+
+### close
+
+Found in 1 file(s):
+- `_completions_py`
+
+### current_completion_snapshot
+
+Found in 1 file(s):
+- `_completions_py`
+
+## F
+
+### FunctionToolCallArgumentsDeltaEvent
+
+Found in 1 file(s):
+- `_events_py`
+
+### FunctionToolCallArgumentsDoneEvent
+
+Found in 1 file(s):
+- `_events_py`
+
+### from_json
+
+Found in 1 file(s):
+- `_completions_py`
+
+## G
+
+### get_done_events
+
+Found in 1 file(s):
+- `_completions_py`
+
+### get_final_completion
+
+Found in 1 file(s):
+- `_completions_py`
+
+## H
+
+### handle_chunk
+
+Found in 1 file(s):
+- `_completions_py`
+
+## I
+
+### inspect
+
+Found in 1 file(s):
+- `_completions_py`
+
+### is_given
+
+Found in 1 file(s):
+- `_completions_py`
+
+## J
+
+### JSON
+
+Found in 3 file(s):
+- `_events_py`
+- `_completions_py`
+- `_types_py`
+
+## L
+
+### LengthFinishReasonError
+
+Found in 1 file(s):
+- `_completions_py`
+
+### List
+
+Found in 1 file(s):
+- `_events_py`
+
+### Literal
+
+Found in 1 file(s):
+- `_events_py`
+
+### LogprobsContentDeltaEvent
+
+Found in 1 file(s):
+- `_events_py`
+
+### LogprobsContentDoneEvent
+
+Found in 1 file(s):
+- `_events_py`
+
+### LogprobsRefusalDeltaEvent
+
+Found in 1 file(s):
+- `_events_py`
+
+### LogprobsRefusalDoneEvent
+
+Found in 1 file(s):
+- `_events_py`
+
+## M
+
+### model_dump
+
+Found in 1 file(s):
+- `_completions_py`
+
+## N
+
+### name
+
+Found in 1 file(s):
+- `_completions_py`
+
+## O
+
+### Omit
+
+Found in 1 file(s):
+- `_completions_py`
+
+## P
+
+### ParsedChatCompletionSnapshot
+
+Found in 1 file(s):
+- `_events_py`
+
+### ParsedChoice
+
+Found in 1 file(s):
+- `_types_py`
+
+### ParsedChoiceSnapshot
+
+Found in 1 file(s):
+- `_completions_py`
+
+### property
+
+Found in 1 file(s):
+- `_completions_py`
+
+## R
+
+### RefusalDeltaEvent
+
+Found in 1 file(s):
+- `_events_py`
+
+### RefusalDoneEvent
+
+Found in 1 file(s):
+- `_events_py`
+
+### ResponseFormat
+
+Found in 1 file(s):
+- `_completions_py`
+
+### ResponseFormatT
+
+Found in 1 file(s):
+- `_events_py`
+
+## S
+
+### Self
+
+Found in 1 file(s):
+- `_completions_py`
+
+### Stream
+
+Found in 1 file(s):
+- `_completions_py`
+
+## T
+
+### TYPE_CHECKING
+
+Found in 1 file(s):
+- `_completions_py`
+
+### TracebackType
+
+Found in 1 file(s):
+- `_completions_py`
+
+### TypeAlias
+
+Found in 1 file(s):
+- `_types_py`
+
+### type
+
+Found in 1 file(s):
+- `_completions_py`
+
+## U
+
+### until_done
+
+Found in 1 file(s):
+- `_completions_py`
+
+## _
+
+### __aenter__
+
+Found in 1 file(s):
+- `_completions_py`
+
+### __aexit__
+
+Found in 1 file(s):
+- `_completions_py`
+
+### __aiter__
+
+Found in 1 file(s):
+- `_completions_py`
+
+### __anext__
+
+Found in 1 file(s):
+- `_completions_py`
+
+### __enter__
+
+Found in 1 file(s):
+- `_completions_py`
+
+### __exit__
+
+Found in 1 file(s):
+- `_completions_py`
+
+### __init__
+
+Found in 1 file(s):
+- `_completions_py`
+
+### __iter__
+
+Found in 1 file(s):
+- `_completions_py`
+
+### __next__
+
+Found in 1 file(s):
+- `_completions_py`
+
+### __stream__
+
+Found in 1 file(s):
+- `_completions_py`
+
+### _accumulate_chunk
+
+Found in 1 file(s):
+- `_completions_py`
+
+### _add_tool_done_event
+
+Found in 1 file(s):
+- `_completions_py`
+
+### _build_events
+
+Found in 1 file(s):
+- `_completions_py`
+
+### _content_done_events
+
+Found in 1 file(s):
+- `_completions_py`
+
+### _convert_initial_chunk_into_snapshot
+
+Found in 1 file(s):
+- `_completions_py`
+
+### _get_choice_state
+
+Found in 1 file(s):
+- `_completions_py`
+
+### _is_valid_chat_completion_chunk_weak
+
+Found in 1 file(s):
+- `_completions_py`
+
+---
+
+*Generated by Repo Book Generator v1.0.0 on 2025-11-18T22:45:16.486759*

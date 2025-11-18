@@ -1,0 +1,60 @@
+# Keyword Index: web_search_tool.py
+
+## File: `src/openai/types/responses/web_search_tool.py`
+
+## Keywords (10 total)
+
+### B
+
+- **BaseModel** <a name="basemodel"></a>
+  - Defined in: `src/openai/types/responses/web_search_tool.py`
+  - Reference: [View in docs](./web_search_tool_py_docs.md)
+
+### C
+
+- **CONTRIBUTING** <a name="contributing"></a>
+  - Defined in: `src/openai/types/responses/web_search_tool.py`
+  - Reference: [View in docs](./web_search_tool_py_docs.md)
+
+### F
+
+- **Filters** <a name="filters"></a>
+  - Defined in: `src/openai/types/responses/web_search_tool.py`
+  - Reference: [View in docs](./web_search_tool_py_docs.md)
+
+### I
+
+- **IANA** <a name="iana"></a>
+  - Defined in: `src/openai/types/responses/web_search_tool.py`
+  - Reference: [View in docs](./web_search_tool_py_docs.md)
+- **ISO** <a name="iso"></a>
+  - Defined in: `src/openai/types/responses/web_search_tool.py`
+  - Reference: [View in docs](./web_search_tool_py_docs.md)
+- **ISO_3166** <a name="iso-3166"></a>
+  - Defined in: `src/openai/types/responses/web_search_tool.py`
+  - Reference: [View in docs](./web_search_tool_py_docs.md)
+
+### L
+
+- **List** <a name="list"></a>
+  - Defined in: `src/openai/types/responses/web_search_tool.py`
+  - Reference: [View in docs](./web_search_tool_py_docs.md)
+- **Literal** <a name="literal"></a>
+  - Defined in: `src/openai/types/responses/web_search_tool.py`
+  - Reference: [View in docs](./web_search_tool_py_docs.md)
+
+### U
+
+- **UserLocation** <a name="userlocation"></a>
+  - Defined in: `src/openai/types/responses/web_search_tool.py`
+  - Reference: [View in docs](./web_search_tool_py_docs.md)
+
+### W
+
+- **WebSearchTool** <a name="websearchtool"></a>
+  - Defined in: `src/openai/types/responses/web_search_tool.py`
+  - Reference: [View in docs](./web_search_tool_py_docs.md)
+
+
+---
+*Generated on 2025-11-18T22:42:46.838074*
